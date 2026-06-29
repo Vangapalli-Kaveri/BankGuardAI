@@ -1,0 +1,7 @@
+Transaction ID: TXN-002341-LR
+Source Account: ACC-9943-US
+Amount: $1,250.00
+Type: ACH Transfer
+Destination Country: United States
+Destination Account: ACC-4412-US
+Description: Monthly utility bill payment.

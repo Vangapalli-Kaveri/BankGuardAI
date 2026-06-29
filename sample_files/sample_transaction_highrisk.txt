@@ -1,0 +1,7 @@
+Transaction ID: TXN-9943109-HR
+Source Account: ACC-7749-US
+Amount: $250,000.00
+Type: Wire Transfer
+Destination Country: Cayman Islands
+Destination Account: ACC-8891-KY
+Description: High-value offshore transfer to shell company account.

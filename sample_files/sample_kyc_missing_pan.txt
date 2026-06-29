@@ -1,0 +1,8 @@
+Customer Name: Priya Patel
+Aadhaar ID: 4567 8901 2345
+Address: 102, Shanti Vihar, Drive-in Road, Ahmedabad, 380054, India
+PAN: Missing
+Signature: Verified (Digital Consent Logged)
+PEP Status: Clear (No PEP flag detected)
+Risk Profile: Medium (Incomplete Documentation)
+Account Status: Pending PAN Verification

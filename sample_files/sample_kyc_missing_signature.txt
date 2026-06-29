@@ -1,0 +1,8 @@
+Customer Name: Amit Singh
+Aadhaar ID: 7890 1234 5678
+Address: C-14, Green Park, New Delhi, 110016, India
+PAN: XYZWP5678A
+Signature: Missing (Signature Verification Failed)
+PEP Status: Clear (No PEP flag detected)
+Risk Profile: Medium (Consent Form Incomplete)
+Account Status: Suspended (Pending Signature Upload)

@@ -1,0 +1,8 @@
+Customer Name: Viktor Boutov
+Aadhaar ID: 1122 3344 5566
+Address: 12, Nevsky Prospekt, St. Petersburg, 190000, Russia
+PAN: REWOP9988Z
+Signature: Verified (Digital Consent Logged)
+PEP Status: Politically Exposed Person (PEP) Flagged
+Risk Profile: High (Sanction List Matching Country)
+Account Status: Enhanced Due Diligence (EDD) Required

@@ -1,0 +1,8 @@
+Customer Name: Rajesh Kumar
+Aadhaar ID: 9876 5432 1098
+Address: 45, Sterling Towers, Bandra West, Mumbai, 400050, India
+PAN: ABCDE1234F
+Signature: Verified (Digital Consent Logged)
+PEP Status: Clear (No PEP flag detected)
+Risk Profile: Low
+Account Status: Active

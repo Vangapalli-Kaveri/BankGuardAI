@@ -96,11 +96,18 @@ pip install -r requirements.txt
 ```
 
 ### 5. Run the Streamlit Application
+
 ```bash
 streamlit run app.py
 ```
-Open [http://localhost:8501](http://localhost:8501) in your browser.
 
+After running the command, Streamlit will automatically launch the application in your default web browser.
+
+By default, the application runs at:
+
+http://localhost:8501
+
+**Note:** This address is only accessible on the local machine where the application is running. To use the application, clone the repository, install the dependencies, and run the above command locally.
 ---
 
 ## 🧪 Running Agent Tests
